@@ -1,4 +1,3 @@
-# main.py - Simple Calculator
 
 def add(a, b):
     return a + b
